@@ -46,10 +46,12 @@ Include `Signed-off-by: Your Name <your.email@example.com>` in your commit messa
 
 ## Development Setup
 
+For documentation changes, clone the public repository and follow the [documentation review checklist](docs/README.md#reviewing-a-documentation-change). Run the final command after editing. This checkout has no SDK installation step.
+
 ```bash
 git clone https://github.com/Thox-ai/magstack-sdk.git
 cd magstack-sdk
-# Follow installation instructions in README.md
+git diff --check
 ```
 
 ## Code Style
